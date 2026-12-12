@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7-beta",
-  "notes": "Maskotka: rozmowa z Chicken AI (przycisk Wlacz mozg AI)",
-  "file": "chicken-update-1.0.7-beta.tar.gz",
-  "sha256": "3cf5a4ac9882998b6f768f3f96b9dc1cc0fcc925a2343456e35747320ba3f177"
+  "version": "1.0.8-beta",
+  "notes": "Maskotka: stoi prosto, rozmowa AI",
+  "file": "chicken-update-1.0.8-beta.tar.gz",
+  "sha256": "0aa42d08d03bb3102c134b23be844cfc9d5e245a5600197010717027e3cd44c6"
 }
