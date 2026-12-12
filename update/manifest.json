@@ -1,6 +1,6 @@
 {
-  "version": "1.0.27-beta",
-  "notes": "Maskotka staje na przyciskach, polach tekstowych i powiadomieniach; naprawa Wi-Fi (wpasupplicant); Chicken AI: animacje myslenia i instalowanie dowolnych programow; chic pulpit (.desktop); instalatory Inno Setup w Wine",
-  "file": "chicken-update-1.0.27-beta.tar.gz",
-  "sha256": "092af0588e84c8df3704c4175d2df60c1eb12769de15e04c798d0f5e40d23a3c"
+  "version": "1.0.28-beta",
+  "notes": "chicken-update robi wszystko jedna komenda (aktualizacja + post-update + restart kurczaka)",
+  "file": "chicken-update-1.0.28-beta.tar.gz",
+  "sha256": "486774c9147776d1fdc532e17dbc4cf5ba8726e3102ccf3ce62fb92f7c1b2467"
 }
