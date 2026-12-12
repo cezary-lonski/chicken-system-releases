@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5-beta",
-  "notes": "Maskotka kiwa sie na boki",
-  "file": "chicken-update-1.0.5-beta.tar.gz",
-  "sha256": "4bdfd3f8f2c2d5a69c45683f2d901d0621631a93325ba4ad28770b102b2ba8b5"
+  "version": "1.0.6-beta",
+  "notes": "Maskotka: wahadlo 360, rzucanie z grawitacja",
+  "file": "chicken-update-1.0.6-beta.tar.gz",
+  "sha256": "fdaaa0bc715082f048a8aec3aa433132a6342392662aea3bb258eb2f469cebba"
 }
