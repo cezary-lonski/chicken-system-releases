@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12-beta",
-  "notes": "Chicken Dzwiek: wybor urzadzenia i sluchawek BT; przycisk na pasku",
-  "file": "chicken-update-1.0.12-beta.tar.gz",
-  "sha256": "ca28e4a71375a211fd79d41b2146a7ffc0aa32d71dfb168ea7000107240c2504"
+  "version": "1.0.13-beta",
+  "notes": "chicken-mascot-gravity <liczba>; ikona multimediow",
+  "file": "chicken-update-1.0.13-beta.tar.gz",
+  "sha256": "073b9add51974b385f63dcd78e1bb80dff01363ceed47d1c37911cbf55e87007"
 }
