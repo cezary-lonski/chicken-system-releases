@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24-beta",
-  "notes": "Grawitacja kurczaka 10; motyw Chicken; Chicken AI 0.7.0; auto-pobranie Ollamy; poprawki maskotki i Chromium",
-  "file": "chicken-update-1.0.24-beta.tar.gz",
-  "sha256": "4db1e7df6ae81d72c625ee09f96f2c9bf545a44f6e36b3f65ded32eefdba7e2f"
+  "version": "1.0.25-beta",
+  "notes": "Komendy Chicken System (okno z opisem kazdej komendy), wiecej tipow kurczaka, kurczak i Chicken AI znaja komendy, motyw Chicken, grawitacja 10",
+  "file": "chicken-update-1.0.25-beta.tar.gz",
+  "sha256": "d6ebfaf9a9a2ec3281202b18ad459734ffbe39c433a89b036913c81fc02b9680"
 }
