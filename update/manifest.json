@@ -1,6 +1,6 @@
 {
-  "version": "1.0.29-beta",
-  "notes": "Alt+F4 jak w Windowsie: na pulpicie okno wylaczania komputera, w oknie zamyka je",
-  "file": "chicken-update-1.0.29-beta.tar.gz",
-  "sha256": "9909ae1de5150307ad01eb421fcf8175ff41370a76d7c0bb30072df1c6c68157"
+  "version": "1.0.30-beta",
+  "notes": "Naprawa: chic i kurczak znowu wykonywalne (brak uprawnien +x w 1.0.27-1.0.29)",
+  "file": "chicken-update-1.0.30-beta.tar.gz",
+  "sha256": "309d2cca183e17249e491ef0c5742cf6036f88fb10fb671789dcaf84a41368c9"
 }
