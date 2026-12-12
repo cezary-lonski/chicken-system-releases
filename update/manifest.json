@@ -1,6 +1,6 @@
 {
-  "version": "1.0.21-beta",
-  "notes": "Kumulatywna paczka (od ISO): nowa karta Chromium, Chicken AI z Twojego kodu, maskotka chodzi po krawedziach okien (poprawiona), PPM Kompiluj do .chic, Chicken Dzwiek",
-  "file": "chicken-update-1.0.21-beta.tar.gz",
-  "sha256": "2f279d4267976f2c8bfb41e4b2a3041124a7517fe7dd5938a7e309b3ff826bd6"
+  "version": "1.0.22-beta",
+  "notes": "Chicken AI 0.7.0, AI steruje kurczakiem (opcjonalnie), automatyczne pobranie Ollamy i modeli, poprawka okna kurczaka, ikona Chicken AI",
+  "file": "chicken-update-1.0.22-beta.tar.gz",
+  "sha256": "1a2b94d38acbc5ac582b3d216fe94eb861c4da6de40769d3acd19e98e8ebc0a0"
 }
