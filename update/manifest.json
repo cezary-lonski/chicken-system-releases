@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11-beta",
-  "notes": "Chicken AI (nowe okno z logo, tryb programisty), maskotka: czynnosci, jedzenie co godzine, programowanie; naprawa Chicken Browser; PPM Skompiluj do .chic; PrtSc; ciezszy kurczak",
-  "file": "chicken-update-1.0.11-beta.tar.gz",
-  "sha256": "2fd798f4ffceaa81d048389fa78c6b76731f8f90245bc4b00e303ce930b694d7"
+  "version": "1.0.12-beta",
+  "notes": "Chicken Dzwiek: wybor urzadzenia i sluchawek BT; przycisk na pasku",
+  "file": "chicken-update-1.0.12-beta.tar.gz",
+  "sha256": "ca28e4a71375a211fd79d41b2146a7ffc0aa32d71dfb168ea7000107240c2504"
 }
