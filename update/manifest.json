@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14-beta",
-  "notes": "Ikony multimediow systemowe (Breeze)",
-  "file": "chicken-update-1.0.14-beta.tar.gz",
-  "sha256": "ef86d999681e12cda28d99a0e571deec3e3a9a66c6737d6cbbc192179bbffc50"
+  "version": "1.0.15-beta",
+  "notes": "Chicken Browser (nowa karta jak na makiecie), Chicken AI instalator aplikacji, ikony wideo, PPM Kompiluj do .chic",
+  "file": "chicken-update-1.0.15-beta.tar.gz",
+  "sha256": "da0a719aebfd9406dc5fbc5b051b5c90ac730cedc58d9ef88741d4359649813b"
 }
