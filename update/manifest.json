@@ -1,6 +1,6 @@
 {
-  "version": "1.0.22-beta",
-  "notes": "Chicken AI 0.7.0, AI steruje kurczakiem (opcjonalnie), automatyczne pobranie Ollamy i modeli, poprawka okna kurczaka, ikona Chicken AI",
-  "file": "chicken-update-1.0.22-beta.tar.gz",
-  "sha256": "1a2b94d38acbc5ac582b3d216fe94eb861c4da6de40769d3acd19e98e8ebc0a0"
+  "version": "1.0.23-beta",
+  "notes": "Motyw Chicken (jasny/ciemny/auto) i ciemny wyglad eksploratora wg grafiki, panel miejsc Dolphina; Chicken AI 0.7.0; automatyczne pobranie Ollamy",
+  "file": "chicken-update-1.0.23-beta.tar.gz",
+  "sha256": "476751c6880caad12a2c04b5415ecc470fd7ec46bbea143985088d19f06b3a71"
 }
