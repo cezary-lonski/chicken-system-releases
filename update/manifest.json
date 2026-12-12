@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13-beta",
-  "notes": "chicken-mascot-gravity <liczba>; ikona multimediow",
-  "file": "chicken-update-1.0.13-beta.tar.gz",
-  "sha256": "073b9add51974b385f63dcd78e1bb80dff01363ceed47d1c37911cbf55e87007"
+  "version": "1.0.14-beta",
+  "notes": "Ikony multimediow systemowe (Breeze)",
+  "file": "chicken-update-1.0.14-beta.tar.gz",
+  "sha256": "ef86d999681e12cda28d99a0e571deec3e3a9a66c6737d6cbbc192179bbffc50"
 }
