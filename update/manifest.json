@@ -1,6 +1,6 @@
 {
-  "version": "1.0.33-beta",
-  "notes": "Pamiec: zram swap, zeby system nie zabijal programow przy braku RAM",
-  "file": "chicken-update-1.0.33-beta.tar.gz",
-  "sha256": "94b9cb271fc78aa0674902e23db9e08aede3c1fff45f816b7a1cc8dcc15db171"
+  "version": "1.0.34-beta",
+  "notes": "Format .chickenpulpit; pytanie 'Ten format nie dziala na tym systemie. Zmienic w .chickenpulpit / .chic?' (Zezwalaj / Zezwalaj zawsze / Nie)",
+  "file": "chicken-update-1.0.34-beta.tar.gz",
+  "sha256": "50067e64113aa65ae3a01db1048fb1bafc0d8cfd98f24aabba0b4b9f2a395640"
 }
