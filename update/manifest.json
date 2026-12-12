@@ -1,1 +1,6 @@
-{"version": "1.0.0-beta", "notes": "", "file": "", "sha256": ""}
+{
+  "version": "1.0.1-beta",
+  "notes": "Maskotka na pulpicie i nowa animacja startu (kurczak biegnie po pasku)",
+  "file": "chicken-update-1.0.1-beta.tar.gz",
+  "sha256": "814fd205c7c022c8b43b27cfa127b084d71172f334cac679876fda9a25c7ee09"
+}
