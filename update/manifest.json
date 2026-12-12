@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3-beta",
-  "notes": "Maskotka: nowa wskazowka, rozmowa PPM, lapanie",
-  "file": "chicken-update-1.0.3-beta.tar.gz",
-  "sha256": "fa0136514e68fb71c3f21ebd678ca4ecb9d188573956d40a0e455d7fb57e69af"
+  "version": "1.0.4-beta",
+  "notes": "Polecenie chicken-update, maskotka",
+  "file": "chicken-update-1.0.4-beta.tar.gz",
+  "sha256": "139f3aa96fdcbc175bf6765083c05c5114b7580ef59b90219ac4e7cc14674b02"
 }
