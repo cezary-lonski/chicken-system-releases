@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17-beta",
-  "notes": "Maskotka: chodzi po krawedziach okien, skacze, samorestart; xdotool",
-  "file": "chicken-update-1.0.17-beta.tar.gz",
-  "sha256": "7702241e91d8d2755c6872da5f5043f6a84e9d6a37a1eefd257c30028f48867a"
+  "version": "1.0.18-beta",
+  "notes": "PPM na .exe: Kompiluj do .chic",
+  "file": "chicken-update-1.0.18-beta.tar.gz",
+  "sha256": "2087e1a55f34fbfdb3758a3158c4e2b61f0fa70a94980e0baffdffb227d7ae77"
 }
