@@ -1,6 +1,6 @@
 {
-  "version": "1.0.19-beta",
-  "notes": "Chromium bez podszywania UA (naprawa claude.ai)",
-  "file": "chicken-update-1.0.19-beta.tar.gz",
-  "sha256": "17ea19bfcef889fdbb5db016f648df03113c92d2425d8076e5713d32a8c2bb50"
+  "version": "1.0.20-beta",
+  "notes": "chicken-update: nie pomija plikow Chicken gdy apt zablokowany; Chromium bez podszywania UA",
+  "file": "chicken-update-1.0.20-beta.tar.gz",
+  "sha256": "12d3a49e5060cece164d1340079aa4efc1b20007a6e3b6c352b4833ad3f2d7c4"
 }
