@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20-beta",
-  "notes": "chicken-update: nie pomija plikow Chicken gdy apt zablokowany; Chromium bez podszywania UA",
-  "file": "chicken-update-1.0.20-beta.tar.gz",
-  "sha256": "12d3a49e5060cece164d1340079aa4efc1b20007a6e3b6c352b4833ad3f2d7c4"
+  "version": "1.0.21-beta",
+  "notes": "Kumulatywna paczka (od ISO): nowa karta Chromium, Chicken AI z Twojego kodu, maskotka chodzi po krawedziach okien (poprawiona), PPM Kompiluj do .chic, Chicken Dzwiek",
+  "file": "chicken-update-1.0.21-beta.tar.gz",
+  "sha256": "2f279d4267976f2c8bfb41e4b2a3041124a7517fe7dd5938a7e309b3ff826bd6"
 }
