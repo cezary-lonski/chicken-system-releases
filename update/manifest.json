@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9-beta",
-  "notes": "Maskotka: obrot bez ucinania",
-  "file": "chicken-update-1.0.9-beta.tar.gz",
-  "sha256": "9cd38cff7113eb43e128aba29790a8140a145ef631e87f1442baba7d84f02d8e"
+  "version": "1.0.10-beta",
+  "notes": "Maskotka: pelny obrot 360 bez ucinania",
+  "file": "chicken-update-1.0.10-beta.tar.gz",
+  "sha256": "cd72eb780aaa02520ecce72f78b6e1f79f507e3f7bf2e14bad42f58fd3d42006"
 }
