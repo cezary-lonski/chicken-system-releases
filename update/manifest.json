@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8-beta",
-  "notes": "Maskotka: stoi prosto, rozmowa AI",
-  "file": "chicken-update-1.0.8-beta.tar.gz",
-  "sha256": "0aa42d08d03bb3102c134b23be844cfc9d5e245a5600197010717027e3cd44c6"
+  "version": "1.0.9-beta",
+  "notes": "Maskotka: obrot bez ucinania",
+  "file": "chicken-update-1.0.9-beta.tar.gz",
+  "sha256": "9cd38cff7113eb43e128aba29790a8140a145ef631e87f1442baba7d84f02d8e"
 }
