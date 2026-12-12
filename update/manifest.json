@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6-beta",
-  "notes": "Maskotka: wahadlo 360, rzucanie z grawitacja",
-  "file": "chicken-update-1.0.6-beta.tar.gz",
-  "sha256": "fdaaa0bc715082f048a8aec3aa433132a6342392662aea3bb258eb2f469cebba"
+  "version": "1.0.7-beta",
+  "notes": "Maskotka: rozmowa z Chicken AI (przycisk Wlacz mozg AI)",
+  "file": "chicken-update-1.0.7-beta.tar.gz",
+  "sha256": "3cf5a4ac9882998b6f768f3f96b9dc1cc0fcc925a2343456e35747320ba3f177"
 }
