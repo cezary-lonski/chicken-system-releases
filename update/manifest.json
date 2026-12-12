@@ -1,6 +1,6 @@
 {
-  "version": "1.0.35-beta",
-  "notes": "chic pokazuje bledy w oknie i zapisuje w ~/.cache/chic-error.log zamiast cicho sie crashowac",
-  "file": "chicken-update-1.0.35-beta.tar.gz",
-  "sha256": "da6e21cc5fcbf4129d96bce364b0bf7abd323859fde8a01db572c1985644e3a6"
+  "version": "1.0.36-beta",
+  "notes": "Kurczak ma dostepny caly zakres okien i ekranu (schodzi z krawedzi); chic czyta tez dziwne pliki .desktop (BOM, CRLF, bez naglowka)",
+  "file": "chicken-update-1.0.36-beta.tar.gz",
+  "sha256": "d4275b395dc2060883e85fa517c71c93c994202c816d570d06d9162a2502a90c"
 }
