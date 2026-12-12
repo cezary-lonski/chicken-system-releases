@@ -1,6 +1,6 @@
 {
-  "version": "1.0.26-beta",
-  "notes": "Kurczak jedzie razem z oknem, na ktorym stoi; komendy.chic; tipy; motyw; Chicken AI 0.7.0",
-  "file": "chicken-update-1.0.26-beta.tar.gz",
-  "sha256": "f0e88b81db875364703ecc21391713f5a774ccec51ac683e3b5f35e8d9d813c2"
+  "version": "1.0.27-beta",
+  "notes": "Maskotka staje na przyciskach, polach tekstowych i powiadomieniach; naprawa Wi-Fi (wpasupplicant); Chicken AI: animacje myslenia i instalowanie dowolnych programow; chic pulpit (.desktop); instalatory Inno Setup w Wine",
+  "file": "chicken-update-1.0.27-beta.tar.gz",
+  "sha256": "092af0588e84c8df3704c4175d2df60c1eb12769de15e04c798d0f5e40d23a3c"
 }
