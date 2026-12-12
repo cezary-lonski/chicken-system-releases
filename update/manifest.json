@@ -1,6 +1,6 @@
 {
-  "version": "1.0.18-beta",
-  "notes": "PPM na .exe: Kompiluj do .chic",
-  "file": "chicken-update-1.0.18-beta.tar.gz",
-  "sha256": "2087e1a55f34fbfdb3758a3158c4e2b61f0fa70a94980e0baffdffb227d7ae77"
+  "version": "1.0.19-beta",
+  "notes": "Chromium bez podszywania UA (naprawa claude.ai)",
+  "file": "chicken-update-1.0.19-beta.tar.gz",
+  "sha256": "17ea19bfcef889fdbb5db016f648df03113c92d2425d8076e5713d32a8c2bb50"
 }
