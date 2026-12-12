@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2-beta",
-  "notes": "Maskotka: PPM = okno rozmowy, da sie ja zlapac, nie ucieka spod kursora",
-  "file": "chicken-update-1.0.2-beta.tar.gz",
-  "sha256": "7050cd9aa79f2d4249698241d7132fd6c3596a9c969dfb71411ea6aade6b4bb6"
+  "version": "1.0.3-beta",
+  "notes": "Maskotka: nowa wskazowka, rozmowa PPM, lapanie",
+  "file": "chicken-update-1.0.3-beta.tar.gz",
+  "sha256": "fa0136514e68fb71c3f21ebd678ca4ecb9d188573956d40a0e455d7fb57e69af"
 }
