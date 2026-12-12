@@ -1,6 +1,6 @@
 {
-  "version": "1.0.23-beta",
-  "notes": "Motyw Chicken (jasny/ciemny/auto) i ciemny wyglad eksploratora wg grafiki, panel miejsc Dolphina; Chicken AI 0.7.0; automatyczne pobranie Ollamy",
-  "file": "chicken-update-1.0.23-beta.tar.gz",
-  "sha256": "476751c6880caad12a2c04b5415ecc470fd7ec46bbea143985088d19f06b3a71"
+  "version": "1.0.24-beta",
+  "notes": "Grawitacja kurczaka 10; motyw Chicken; Chicken AI 0.7.0; auto-pobranie Ollamy; poprawki maskotki i Chromium",
+  "file": "chicken-update-1.0.24-beta.tar.gz",
+  "sha256": "4db1e7df6ae81d72c625ee09f96f2c9bf545a44f6e36b3f65ded32eefdba7e2f"
 }
