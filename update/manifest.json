@@ -1,6 +1,6 @@
 {
-  "version": "1.0.28-beta",
-  "notes": "chicken-update robi wszystko jedna komenda (aktualizacja + post-update + restart kurczaka)",
-  "file": "chicken-update-1.0.28-beta.tar.gz",
-  "sha256": "486774c9147776d1fdc532e17dbc4cf5ba8726e3102ccf3ce62fb92f7c1b2467"
+  "version": "1.0.29-beta",
+  "notes": "Alt+F4 jak w Windowsie: na pulpicie okno wylaczania komputera, w oknie zamyka je",
+  "file": "chicken-update-1.0.29-beta.tar.gz",
+  "sha256": "9909ae1de5150307ad01eb421fcf8175ff41370a76d7c0bb30072df1c6c68157"
 }
