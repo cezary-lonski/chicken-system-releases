@@ -1,6 +1,6 @@
 {
-  "version": "1.0.25-beta",
-  "notes": "Komendy Chicken System (okno z opisem kazdej komendy), wiecej tipow kurczaka, kurczak i Chicken AI znaja komendy, motyw Chicken, grawitacja 10",
-  "file": "chicken-update-1.0.25-beta.tar.gz",
-  "sha256": "d6ebfaf9a9a2ec3281202b18ad459734ffbe39c433a89b036913c81fc02b9680"
+  "version": "1.0.26-beta",
+  "notes": "Kurczak jedzie razem z oknem, na ktorym stoi; komendy.chic; tipy; motyw; Chicken AI 0.7.0",
+  "file": "chicken-update-1.0.26-beta.tar.gz",
+  "sha256": "f0e88b81db875364703ecc21391713f5a774ccec51ac683e3b5f35e8d9d813c2"
 }
