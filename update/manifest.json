@@ -1,6 +1,6 @@
 {
-  "version": "1.0.34-beta",
-  "notes": "Format .chickenpulpit; pytanie 'Ten format nie dziala na tym systemie. Zmienic w .chickenpulpit / .chic?' (Zezwalaj / Zezwalaj zawsze / Nie)",
-  "file": "chicken-update-1.0.34-beta.tar.gz",
-  "sha256": "50067e64113aa65ae3a01db1048fb1bafc0d8cfd98f24aabba0b4b9f2a395640"
+  "version": "1.0.35-beta",
+  "notes": "chic pokazuje bledy w oknie i zapisuje w ~/.cache/chic-error.log zamiast cicho sie crashowac",
+  "file": "chicken-update-1.0.35-beta.tar.gz",
+  "sha256": "da6e21cc5fcbf4129d96bce364b0bf7abd323859fde8a01db572c1985644e3a6"
 }
