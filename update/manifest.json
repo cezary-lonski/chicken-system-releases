@@ -1,6 +1,6 @@
 {
-  "version": "1.0.31-beta",
-  "notes": "Dwuklik na .desktop i .exe: pytanie Zezwalaj / Zezwalaj zawsze / Nie (zmiana na Chicken Pulpit / .chic)",
-  "file": "chicken-update-1.0.31-beta.tar.gz",
-  "sha256": "f2d7121b6dcb27c1866fffa240f64aa060159fa6c29dd8b6e03e38d3b285ec05"
+  "version": "1.0.32-beta",
+  "notes": "Dolphin: pliki wykonywalne (.desktop) otwieraja sie przez chic zamiast pytania Otworz/Wykonaj",
+  "file": "chicken-update-1.0.32-beta.tar.gz",
+  "sha256": "6bf006ce9f3557ce6c2f36c8ff742bf3b1e987378f4dcb393eaa72651c4f8c1e"
 }
