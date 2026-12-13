@@ -1,6 +1,6 @@
 {
-  "version": "1.0.40-beta",
-  "notes": "Skrot .chickenpulpit: gdy programu nie ma (np. Spotify), pokazuje komunikat i proponuje instalacje przez Chicken AI",
-  "file": "chicken-update-1.0.40-beta.tar.gz",
-  "sha256": "52c266f68df18f71e464505c804fa9f00756ff76b9d9c5cc8c0d28ef52f7f27b"
+  "version": "1.0.41-beta",
+  "notes": "Menu PPM: 'Przekompiluj na .chic / Chicken Pulpit' zamiast 'Chicken: zrob aplikacje'; wiecej typow exe",
+  "file": "chicken-update-1.0.41-beta.tar.gz",
+  "sha256": "61b31e833e70e38929511c90c1e4b34d662f8dd818377f64715524f05fba08ad"
 }
