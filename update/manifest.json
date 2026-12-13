@@ -1,6 +1,6 @@
 {
-  "version": "1.0.52-beta",
-  "notes": "Chicken AI: model nie instaluje sie od nowa, animacja myslenia i rozgrzewania modelu w oknie rozmowy, ponawianie po zerwaniu polaczenia",
-  "file": "chicken-update-1.0.52-beta.tar.gz",
-  "sha256": "b3a4fd51b9f182ebf2d252b75764c7a13e617337e8a4d35e41666fe4150353ca"
+  "version": "1.0.54-beta",
+  "notes": "1.0.54-beta: Chicken Store (84 pozycje, w tym Spotify; instalacja Linux->Wine->WWW, ikony stron), Chicken Files zamiast Dolphina, chic-open jako domyslny dla .exe/.msi/.AppImage/.chic/archiwow + Chicken Compiler (chic compile), poprawki Chicken AI (rozgrzewanie modelu, ponowienie, model nie instaluje sie za kazdym razem), motyw okien Chicken 11, nowy program Test klawiszy.",
+  "file": "chicken-update-1.0.54-beta.tar.gz",
+  "sha256": "1134c6e77e6afd46a0484a61bd031785ca01337ec3c8ee93e445197b8e8eb9e0"
 }
