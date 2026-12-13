@@ -1,6 +1,6 @@
 {
-  "version": "1.0.38-beta",
-  "notes": "Ikony zasobnika systemowego i ustawien: domyslne systemowe (Breeze) zamiast wlasnych",
-  "file": "chicken-update-1.0.38-beta.tar.gz",
-  "sha256": "0f9d7a3656081b46a0f84a391264ce7bb3f3d47915ac8dbe6abcb34d3df4a4fb"
+  "version": "1.0.39-beta",
+  "notes": "Kurczak na kursorze: prawdziwe wahadlo, kreci sie dopiero gdy rozbujasz go machaniem na boki",
+  "file": "chicken-update-1.0.39-beta.tar.gz",
+  "sha256": "cfc961c6b6b1634c0a22d8581a2fdbbc440a82b18c435b2c1e86d8574fc2dd58"
 }
