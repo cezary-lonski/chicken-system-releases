@@ -1,6 +1,6 @@
 {
-  "version": "1.0.43-beta",
-  "notes": "Archiwa .tar.gz/.tar.xz/.zip z gotowym programem mozna przekompilowac na .chic (PPM)",
-  "file": "chicken-update-1.0.43-beta.tar.gz",
-  "sha256": "659212b2cb60e2b7c7540817688f62d4988fc7e5900504380bb55198e4435542"
+  "version": "1.0.44-beta",
+  "notes": "Skroty (.desktop/.chickenpulpit) pokazuja komunikat z bledem, gdy program pada zaraz po starcie",
+  "file": "chicken-update-1.0.44-beta.tar.gz",
+  "sha256": "c4543b4f8e516db4d16b76046696699f8466d1a98f63895b80d9db8f1abb09ff"
 }
