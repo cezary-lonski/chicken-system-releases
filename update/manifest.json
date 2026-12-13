@@ -1,6 +1,6 @@
 {
-  "version": "1.0.44-beta",
-  "notes": "Skroty (.desktop/.chickenpulpit) pokazuja komunikat z bledem, gdy program pada zaraz po starcie",
-  "file": "chicken-update-1.0.44-beta.tar.gz",
-  "sha256": "c4543b4f8e516db4d16b76046696699f8466d1a98f63895b80d9db8f1abb09ff"
+  "version": "1.0.45-beta",
+  "notes": "Wine: dociaga winbind (ntlm_auth)",
+  "file": "chicken-update-1.0.45-beta.tar.gz",
+  "sha256": "a9d0dabc53b5ca6dea2582e3c14f786d0a23b5f86c3f96384a8cce823801dd58"
 }
