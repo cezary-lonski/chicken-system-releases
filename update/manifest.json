@@ -1,6 +1,6 @@
 {
-  "version": "1.0.54-beta",
-  "notes": "1.0.54-beta: Chicken Store (84 pozycje, w tym Spotify; instalacja Linux->Wine->WWW, ikony stron), Chicken Files zamiast Dolphina, chic-open jako domyslny dla .exe/.msi/.AppImage/.chic/archiwow + Chicken Compiler (chic compile), poprawki Chicken AI (rozgrzewanie modelu, ponowienie, model nie instaluje sie za kazdym razem), motyw okien Chicken 11, nowy program Test klawiszy.",
-  "file": "chicken-update-1.0.54-beta.tar.gz",
-  "sha256": "1134c6e77e6afd46a0484a61bd031785ca01337ec3c8ee93e445197b8e8eb9e0"
+  "version": "1.0.55-beta",
+  "notes": "1.0.55-beta: klawisz Copilot (Meta+Shift+Touchpad Off) uruchamia Chicken AI; dwuklik na .chic: nowy plik o tym samym id nie uruchamia po cichu starej instalacji (pytanie Zastapic?), bledy startu aplikacji widoczne w oknie; Test klawiszy; sklep 84 pozycje, Chicken Files, chic-open, poprawki Chicken AI.",
+  "file": "chicken-update-1.0.55-beta.tar.gz",
+  "sha256": "d72168f9f6f1c4c62b695ea09760d722b78f1252a40bf0a3b1a354c365624b3c"
 }
