@@ -1,6 +1,6 @@
 {
-  "version": "1.0.46-beta",
-  "notes": "Kurczak naprawde gotuje co godzine (zegar w pliku, restarty go nie zeruja)",
-  "file": "chicken-update-1.0.46-beta.tar.gz",
-  "sha256": "16d44910978ccf53ad855fd4b6d287d6949de5b25e40aa274b680937a48e5b14"
+  "version": "1.0.47-beta",
+  "notes": "Kurczak dochodzi do samego brzegu ekranu: bez odbicia i niewidzialnej sciany",
+  "file": "chicken-update-1.0.47-beta.tar.gz",
+  "sha256": "5bb97977472f53cd3f4ea19891dd3af0e71972e3849fecc0817911560a5f6944"
 }
