@@ -1,6 +1,6 @@
 {
-  "version": "1.0.42-beta",
-  "notes": "Dwuklik na .exe pyta 'Zmienic w .chic?' zamiast uruchamiac Wine; zainstalowane skroty .desktop (Wine) uruchamiaja sie bez pytania",
-  "file": "chicken-update-1.0.42-beta.tar.gz",
-  "sha256": "72d265e5ebd48a7181d42ea4afdb5f478cf6b4370c60699eac7bf09e71d54520"
+  "version": "1.0.43-beta",
+  "notes": "Archiwa .tar.gz/.tar.xz/.zip z gotowym programem mozna przekompilowac na .chic (PPM)",
+  "file": "chicken-update-1.0.43-beta.tar.gz",
+  "sha256": "659212b2cb60e2b7c7540817688f62d4988fc7e5900504380bb55198e4435542"
 }
