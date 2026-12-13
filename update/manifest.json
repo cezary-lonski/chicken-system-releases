@@ -1,6 +1,6 @@
 {
-  "version": "1.0.50-beta",
-  "notes": "Chicken Store (katalog w sieci), Chicken Files (zastepuje Dolphina; nietestowany na sprzecie), chic-fetch; duze przyciski okien Windows 11; kurczak do brzegu ekranu",
-  "file": "chicken-update-1.0.50-beta.tar.gz",
-  "sha256": "ed06c281a6ec130c30f2ad93a55e77112e05fd90f08f86b885d073beb5cfe8be"
+  "version": "1.0.51-beta",
+  "notes": "Ikony systemowe w zasobniku i przycisku Pokaz pulpit (usuniete nadpisania motywu Chicken)",
+  "file": "chicken-update-1.0.51-beta.tar.gz",
+  "sha256": "35f5a9de166cc11ef0b9ae49692a385ee68cf6cd19dc6aec47b3cf2c99ecd6f3"
 }
