@@ -1,6 +1,6 @@
 {
-  "version": "1.0.48-beta",
-  "notes": "Kurczak dochodzi do samego brzegu ekranu (okno poza menedzerem okien)",
-  "file": "chicken-update-1.0.48-beta.tar.gz",
-  "sha256": "640943254469d26a6356976145d9bb5b5055f0916ac7df18fd315be777027d36"
+  "version": "1.0.49-beta",
+  "notes": "Duze przyciski okien jak w Windows 11 (motyw Chicken 11); kurczak do brzegu ekranu",
+  "file": "chicken-update-1.0.49-beta.tar.gz",
+  "sha256": "b4553c5244b4b7b5b95950a5b018141a31060940820f4a0fe4f777c814f11c94"
 }
