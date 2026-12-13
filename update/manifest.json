@@ -1,6 +1,6 @@
 {
-  "version": "1.0.51-beta",
-  "notes": "Ikony systemowe w zasobniku i przycisku Pokaz pulpit (usuniete nadpisania motywu Chicken)",
-  "file": "chicken-update-1.0.51-beta.tar.gz",
-  "sha256": "35f5a9de166cc11ef0b9ae49692a385ee68cf6cd19dc6aec47b3cf2c99ecd6f3"
+  "version": "1.0.52-beta",
+  "notes": "Chicken AI: model nie instaluje sie od nowa, animacja myslenia i rozgrzewania modelu w oknie rozmowy, ponawianie po zerwaniu polaczenia",
+  "file": "chicken-update-1.0.52-beta.tar.gz",
+  "sha256": "b3a4fd51b9f182ebf2d252b75764c7a13e617337e8a4d35e41666fe4150353ca"
 }
