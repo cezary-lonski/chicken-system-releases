@@ -1,6 +1,6 @@
 {
-  "version": "1.0.45-beta",
-  "notes": "Wine: dociaga winbind (ntlm_auth)",
-  "file": "chicken-update-1.0.45-beta.tar.gz",
-  "sha256": "a9d0dabc53b5ca6dea2582e3c14f786d0a23b5f86c3f96384a8cce823801dd58"
+  "version": "1.0.46-beta",
+  "notes": "Kurczak naprawde gotuje co godzine (zegar w pliku, restarty go nie zeruja)",
+  "file": "chicken-update-1.0.46-beta.tar.gz",
+  "sha256": "16d44910978ccf53ad855fd4b6d287d6949de5b25e40aa274b680937a48e5b14"
 }
