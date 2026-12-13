@@ -1,6 +1,6 @@
 {
-  "version": "1.0.37-beta",
-  "notes": "Menu PPM: Przekompiluj na .chic (exe/msi/AppImage) i Przekompiluj na Chicken Pulpit (.desktop)",
-  "file": "chicken-update-1.0.37-beta.tar.gz",
-  "sha256": "bdf6371bca768d5d0488693a3e9dd8f49272797d59259bb079273dff48ab8ae8"
+  "version": "1.0.38-beta",
+  "notes": "Ikony zasobnika systemowego i ustawien: domyslne systemowe (Breeze) zamiast wlasnych",
+  "file": "chicken-update-1.0.38-beta.tar.gz",
+  "sha256": "0f9d7a3656081b46a0f84a391264ce7bb3f3d47915ac8dbe6abcb34d3df4a4fb"
 }
