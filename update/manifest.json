@@ -1,6 +1,6 @@
 {
-  "version": "1.0.47-beta",
-  "notes": "Kurczak dochodzi do samego brzegu ekranu: bez odbicia i niewidzialnej sciany",
-  "file": "chicken-update-1.0.47-beta.tar.gz",
-  "sha256": "5bb97977472f53cd3f4ea19891dd3af0e71972e3849fecc0817911560a5f6944"
+  "version": "1.0.48-beta",
+  "notes": "Kurczak dochodzi do samego brzegu ekranu (okno poza menedzerem okien)",
+  "file": "chicken-update-1.0.48-beta.tar.gz",
+  "sha256": "640943254469d26a6356976145d9bb5b5055f0916ac7df18fd315be777027d36"
 }
