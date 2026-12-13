@@ -1,6 +1,6 @@
 {
-  "version": "1.0.41-beta",
-  "notes": "Menu PPM: 'Przekompiluj na .chic / Chicken Pulpit' zamiast 'Chicken: zrob aplikacje'; wiecej typow exe",
-  "file": "chicken-update-1.0.41-beta.tar.gz",
-  "sha256": "61b31e833e70e38929511c90c1e4b34d662f8dd818377f64715524f05fba08ad"
+  "version": "1.0.42-beta",
+  "notes": "Dwuklik na .exe pyta 'Zmienic w .chic?' zamiast uruchamiac Wine; zainstalowane skroty .desktop (Wine) uruchamiaja sie bez pytania",
+  "file": "chicken-update-1.0.42-beta.tar.gz",
+  "sha256": "72d265e5ebd48a7181d42ea4afdb5f478cf6b4370c60699eac7bf09e71d54520"
 }
