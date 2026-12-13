@@ -1,6 +1,6 @@
 {
-  "version": "1.0.36-beta",
-  "notes": "Kurczak ma dostepny caly zakres okien i ekranu (schodzi z krawedzi); chic czyta tez dziwne pliki .desktop (BOM, CRLF, bez naglowka)",
-  "file": "chicken-update-1.0.36-beta.tar.gz",
-  "sha256": "d4275b395dc2060883e85fa517c71c93c994202c816d570d06d9162a2502a90c"
+  "version": "1.0.37-beta",
+  "notes": "Menu PPM: Przekompiluj na .chic (exe/msi/AppImage) i Przekompiluj na Chicken Pulpit (.desktop)",
+  "file": "chicken-update-1.0.37-beta.tar.gz",
+  "sha256": "bdf6371bca768d5d0488693a3e9dd8f49272797d59259bb079273dff48ab8ae8"
 }
