@@ -1,6 +1,6 @@
 {
-  "version": "1.0.39-beta",
-  "notes": "Kurczak na kursorze: prawdziwe wahadlo, kreci sie dopiero gdy rozbujasz go machaniem na boki",
-  "file": "chicken-update-1.0.39-beta.tar.gz",
-  "sha256": "cfc961c6b6b1634c0a22d8581a2fdbbc440a82b18c435b2c1e86d8574fc2dd58"
+  "version": "1.0.40-beta",
+  "notes": "Skrot .chickenpulpit: gdy programu nie ma (np. Spotify), pokazuje komunikat i proponuje instalacje przez Chicken AI",
+  "file": "chicken-update-1.0.40-beta.tar.gz",
+  "sha256": "52c266f68df18f71e464505c804fa9f00756ff76b9d9c5cc8c0d28ef52f7f27b"
 }
