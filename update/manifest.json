@@ -1,6 +1,6 @@
 {
-  "version": "1.0.55-beta",
-  "notes": "1.0.55-beta: klawisz Copilot (Meta+Shift+Touchpad Off) uruchamia Chicken AI; dwuklik na .chic: nowy plik o tym samym id nie uruchamia po cichu starej instalacji (pytanie Zastapic?), bledy startu aplikacji widoczne w oknie; Test klawiszy; sklep 84 pozycje, Chicken Files, chic-open, poprawki Chicken AI.",
-  "file": "chicken-update-1.0.55-beta.tar.gz",
-  "sha256": "d72168f9f6f1c4c62b695ea09760d722b78f1252a40bf0a3b1a354c365624b3c"
+  "version": "1.0.56-beta",
+  "notes": "1.0.56-beta: komendy chicken-sys-mouse-rate i chicken-sys-mascot-rate (tempo myszki i maskotki); Chicken AI: szukanie w internecie, czytanie stron, przegladarka, wykonywanie polecen w terminalu, zgoda na cala sesje; maskotka: instalacja najpierw przez Chicken Store, sprawdzanie pakietow apt, Flathub i wyszukiwarka, przypomnienie o przerwie po 3 godzinach; Generator kodu od poczatku; usuwanie instalatora i skrotow Zainstaluj Chicken System po instalacji; skroty Print Screen; klawisz Copilot; poprawki uruchamiania .chic.",
+  "file": "chicken-update-1.0.56-beta.tar.gz",
+  "sha256": "677ec7ca7671e7d45b6c973d3c00376590df9f4980ad89bca26301b2ae74a8ec"
 }
