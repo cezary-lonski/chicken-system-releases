@@ -1,6 +1,6 @@
 {
-  "version": "1.0.56-beta",
-  "notes": "1.0.56-beta: komendy chicken-sys-mouse-rate i chicken-sys-mascot-rate (tempo myszki i maskotki); Chicken AI: szukanie w internecie, czytanie stron, przegladarka, wykonywanie polecen w terminalu, zgoda na cala sesje; maskotka: instalacja najpierw przez Chicken Store, sprawdzanie pakietow apt, Flathub i wyszukiwarka, przypomnienie o przerwie po 3 godzinach; Generator kodu od poczatku; usuwanie instalatora i skrotow Zainstaluj Chicken System po instalacji; skroty Print Screen; klawisz Copilot; poprawki uruchamiania .chic.",
-  "file": "chicken-update-1.0.56-beta.tar.gz",
-  "sha256": "677ec7ca7671e7d45b6c973d3c00376590df9f4980ad89bca26301b2ae74a8ec"
+  "version": "1.0.57-beta",
+  "notes": "1.0.57-beta: maskotka rozumie polecenia ruchu z rozmowy bez modelu AI (rog, srodek, kursor, ikona na pasku zadan); nowy baner w Chicken Store; plus wszystko z 1.0.56 (komendy chicken-sys-mouse-rate i chicken-sys-mascot-rate, nowe narzedzia Chicken AI, klawisz Copilot, sprzatanie instalatora po instalacji).",
+  "file": "chicken-update-1.0.57-beta.tar.gz",
+  "sha256": "72a047555adf9d447e13a963f223c51cd5a2f22b20b4f5c519fcb44d0bac81a2"
 }
