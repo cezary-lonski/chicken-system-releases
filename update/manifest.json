@@ -1,6 +1,6 @@
 {
-  "version": "1.0.60-beta",
-  "notes": "1.0.60-beta: okno Komendy zna wszystkie 48 polecen (m.in. chicken-sys-mouse-rate i chicken-sys-mascot-rate); plus wszystko z 1.0.59 (kurze przyciski okien jasne i ciemne, jezyki CHIC i CHICKENPULPIT)",
-  "file": "chicken-update-1.0.60-beta.tar.gz",
-  "sha256": "7a6870b79c34bd26f7e39a5db06ce2b1cb5aefbcdc3d6a23d8d97e623205c6ce"
+  "version": "1.0.61-beta",
+  "notes": "1.0.61-beta: komenda chicken-update pokazuje okno Dostepna aktualizacja <wersja> z opisem i przyciskami Instaluj / Ignoruj (po Ignoruj wznowisz ja wpisujac w konsoli chicken-update); to samo okno przy logowaniu; plus wszystko z 1.0.60",
+  "file": "chicken-update-1.0.61-beta.tar.gz",
+  "sha256": "5b5066740ce4033f45a516c6bd3ec394e12f4ed33c0eae1ec8769222cb5953bc"
 }
