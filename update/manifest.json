@@ -1,6 +1,6 @@
 {
-  "version": "1.0.61-beta",
-  "notes": "1.0.61-beta: komenda chicken-update pokazuje okno Dostepna aktualizacja <wersja> z opisem i przyciskami Instaluj / Ignoruj (po Ignoruj wznowisz ja wpisujac w konsoli chicken-update); to samo okno przy logowaniu; plus wszystko z 1.0.60",
-  "file": "chicken-update-1.0.61-beta.tar.gz",
-  "sha256": "5b5066740ce4033f45a516c6bd3ec394e12f4ed33c0eae1ec8769222cb5953bc"
+  "version": "1.0.62-beta",
+  "notes": "1.0.62-beta: kurczak spi w lozku od 20:00 do 6:00 (nowa animacja, menu Spanie w nocy; dotkniecie lub rozmowa odsuwa spanie o 10 minut); plus wszystko z 1.0.61 (okno Dostepna aktualizacja Instaluj / Ignoruj)",
+  "file": "chicken-update-1.0.62-beta.tar.gz",
+  "sha256": "dec6001bb93244537713ccd198a47ac727784a1bcfd506f04f25103d9991990b"
 }
