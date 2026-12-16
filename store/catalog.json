@@ -1300,8 +1300,8 @@
       "version": "1.0",
       "details": "Okno z każdą komendą Chicken System: rozwiń polecenie, a zobaczysz, co robi i jak go użyć",
       "package": "packages/komendy.chic",
-      "sha256": "2b41d2ebeb4c16f1e7bf4a25eeed56ec810dc48ca7c0f565a094579f4092360b",
-      "size": 26465,
+      "sha256": "af2fe0684c84cfff49e7df514ccfcd665b013e3b8c02bdd3dacd7c00f40d85fb",
+      "size": 26873,
       "app_id": "komendy"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.59-beta",
-  "notes": "1.0.59-beta: nowe kurze przyciski okien (jasny i ciemny motyw, przelaczane automatycznie); jezyki CHIC i CHICKENPULPIT (bajtkod + maszyna wirtualna, chickenpulpit, naprawa skladnikow runtime-heal); plus wszystko z 1.0.57/1.0.58",
-  "file": "chicken-update-1.0.59-beta.tar.gz",
-  "sha256": "fd89ab5571548bdb47bd9bee7af17a95505782a8a5f4ad6028087e3f68672dd8"
+  "version": "1.0.60-beta",
+  "notes": "1.0.60-beta: okno Komendy zna wszystkie 48 polecen (m.in. chicken-sys-mouse-rate i chicken-sys-mascot-rate); plus wszystko z 1.0.59 (kurze przyciski okien jasne i ciemne, jezyki CHIC i CHICKENPULPIT)",
+  "file": "chicken-update-1.0.60-beta.tar.gz",
+  "sha256": "7a6870b79c34bd26f7e39a5db06ce2b1cb5aefbcdc3d6a23d8d97e623205c6ce"
 }
