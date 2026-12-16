@@ -1,6 +1,6 @@
 {
-  "version": "1.0.57-beta",
-  "notes": "1.0.57-beta: maskotka rozumie polecenia ruchu z rozmowy bez modelu AI (rog, srodek, kursor, ikona na pasku zadan); nowy baner w Chicken Store; plus wszystko z 1.0.56 (komendy chicken-sys-mouse-rate i chicken-sys-mascot-rate, nowe narzedzia Chicken AI, klawisz Copilot, sprzatanie instalatora po instalacji).",
-  "file": "chicken-update-1.0.57-beta.tar.gz",
-  "sha256": "72a047555adf9d447e13a963f223c51cd5a2f22b20b4f5c519fcb44d0bac81a2"
+  "version": "1.0.59-beta",
+  "notes": "1.0.59-beta: nowe kurze przyciski okien (jasny i ciemny motyw, przelaczane automatycznie); jezyki CHIC i CHICKENPULPIT (bajtkod + maszyna wirtualna, chickenpulpit, naprawa skladnikow runtime-heal); plus wszystko z 1.0.57/1.0.58",
+  "file": "chicken-update-1.0.59-beta.tar.gz",
+  "sha256": "fd89ab5571548bdb47bd9bee7af17a95505782a8a5f4ad6028087e3f68672dd8"
 }
