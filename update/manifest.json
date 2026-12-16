@@ -1,6 +1,6 @@
 {
-  "version": "1.0.62-beta",
-  "notes": "1.0.62-beta: kurczak spi w lozku od 20:00 do 6:00 (nowa animacja, menu Spanie w nocy; dotkniecie lub rozmowa odsuwa spanie o 10 minut); plus wszystko z 1.0.61 (okno Dostepna aktualizacja Instaluj / Ignoruj)",
-  "file": "chicken-update-1.0.62-beta.tar.gz",
-  "sha256": "dec6001bb93244537713ccd198a47ac727784a1bcfd506f04f25103d9991990b"
+  "version": "1.0.63-beta",
+  "notes": "1.0.63-beta: kurczak spi w lozku z Twojej grafiki (13 klatek, od 20:00 do 6:00); plus wszystko z 1.0.62",
+  "file": "chicken-update-1.0.63-beta.tar.gz",
+  "sha256": "31db12787195901a18c439e5aebe12e151f507fd7b1ea27a5d0420b7e9a71099"
 }
