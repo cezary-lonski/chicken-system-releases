@@ -1,6 +1,6 @@
 {
-  "version": "1.0.64-beta",
-  "notes": "1.0.64-beta: launcher Wine (np. Spotify) z kodem wyjscia != 0 przy dzialajacym programie nie jest juz falszywa awaria; naprawa klawisza Print Screen (usuniecie starych skrotow Spectacle, jednorazowo); plus wszystko z 1.0.63",
-  "file": "chicken-update-1.0.64-beta.tar.gz",
-  "sha256": "a97519a531033ade546caaecbe440ec1d0ff7f650ea9329956321b379007931e"
+  "version": "1.0.65-beta",
+  "notes": "1.0.65-beta: nowe okno aktualizacji (Czy chcesz zainstalowac N aktualizacji? Tak / Nie); chicken-update bez hasla w sesji lokalnej (polityka polkit instaluje sie przy post-update; plik /etc/chicken/update-require-password przywraca haslo); Wine udaje Windows 10 w aplikacjach z .exe, programy z Windowsa dostaja jezyk polski; plus wszystko z 1.0.64",
+  "file": "chicken-update-1.0.65-beta.tar.gz",
+  "sha256": "a570ab078dc9f0aaf65270358869bdf1202d19d98c3618232ec2e31b0cef915a"
 }

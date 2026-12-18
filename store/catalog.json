@@ -234,8 +234,8 @@
       "new": true,
       "homepage": "https://www.minecraft.net/download",
       "package": "packages/minecraft-launcher.chic",
-      "sha256": "3750158a38ecedccd8ffef00c66e48102936692f3e6ffb08e593d5b9741b48be",
-      "size": 5370,
+      "sha256": "70d673119ff03ad040e223d208411344578a1303cd01aee0559af16bd205916a",
+      "size": 5615,
       "app_id": "minecraft-launcher"
     },
     {
