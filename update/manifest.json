@@ -1,6 +1,6 @@
 {
-  "version": "1.0.65-beta",
-  "notes": "1.0.65-beta: nowe okno aktualizacji (Czy chcesz zainstalowac N aktualizacji? Tak / Nie); chicken-update bez hasla w sesji lokalnej (polityka polkit instaluje sie przy post-update; plik /etc/chicken/update-require-password przywraca haslo); Wine udaje Windows 10 w aplikacjach z .exe, programy z Windowsa dostaja jezyk polski; plus wszystko z 1.0.64",
-  "file": "chicken-update-1.0.65-beta.tar.gz",
-  "sha256": "a570ab078dc9f0aaf65270358869bdf1202d19d98c3618232ec2e31b0cef915a"
+  "version": "1.0.66",
+  "notes": "1.0.66: Chicken Store: Zainstaluj otwiera konsole z komendami instalacji na Linuksie, Wine tylko na wyrazna prosbe; dwuklik na znanym instalatorze Windows (Spotify, Discord, Claude, Telegram, Minecraft, VS Code...) proponuje otwarcie w Sklepie; Minecraft Launcher najpierw probuje wersji Windows przez Wine; plus wszystko z 1.0.65-beta",
+  "file": "chicken-update-1.0.66.tar.gz",
+  "sha256": "e27f30f6e15521c7ad93b3f89906811561308798cabdc319153b35be4e002f8c"
 }

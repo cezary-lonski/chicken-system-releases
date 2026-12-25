@@ -224,7 +224,7 @@
       "id": "minecraft-launcher",
       "name": "Minecraft Launcher",
       "description": "Oficjalny launcher Minecraft Java Edition od Mojang.",
-      "details": "Oficjalny launcher Minecraft: Java Edition. Przy pierwszym uruchomieniu aplikacja pobiera archiwum bezpośrednio od Mojang, rozpakowuje je do katalogu użytkownika (bez roota) i uruchamia. Gra jest płatna i wymaga konta Microsoft z kupionym Minecraftem. Sumy kontrolnej od wydawcy nie ma, więc zabezpieczeniem jest tylko HTTPS.",
+      "details": "Oficjalny launcher Minecraft od Mojang w wersji dla Windowsa, uruchamiany przez Wine (Wine udaje Windows 10), dzięki czemu launcher nie twierdzi, że działa na Linuksie. Instalator pobierany jest bezpośrednio od Mojang. Gdy Wine się nie uda, zostaje natywny launcher dla Linuksa (archiwum od Mojang, bez roota). Gra jest płatna i wymaga konta Microsoft z kupionym Minecraftem. Edycja Bedrock jest sprzedawana przez Microsoft Store, którego Wine nie uruchomi, więc Bedrock może nadal nie dać się zainstalować. Sumy kontrolnej od wydawcy nie ma, więc zabezpieczeniem jest tylko HTTPS.",
       "category": "games",
       "kind": "chic-fetch",
       "source": "apps/minecraft-launcher",
@@ -234,8 +234,8 @@
       "new": true,
       "homepage": "https://www.minecraft.net/download",
       "package": "packages/minecraft-launcher.chic",
-      "sha256": "70d673119ff03ad040e223d208411344578a1303cd01aee0559af16bd205916a",
-      "size": 5615,
+      "sha256": "6ef819a2121aff761a02b919b1c050591b0fe2925ea4a0e20bd51d20b2df4612",
+      "size": 5665,
       "app_id": "minecraft-launcher"
     },
     {
@@ -275,8 +275,8 @@
     {
       "id": "claude",
       "name": "Claude",
-      "description": "Asystent AI Claude od Anthropic (instalator Windows przez Wine, a gdy się nie uda: strona w oknie aplikacji).",
-      "details": "Claude nie ma oficjalnej aplikacji na Linuksa, więc sklep próbuje zainstalować wersję dla Windowsa przez Wine (pojawi się okno instalatora). Jeśli to się nie uda, Claude zostanie zainstalowany jako aplikacja WWW (claude.ai) w osobnym oknie. Wymaga internetu i konta Claude. Aplikacja używa tego samego identyfikatora co Claude dołączony do systemu, więc nie powstaje drugi skrót.",
+      "description": "Asystent AI Claude od Anthropic (brak wersji na Linuksa: strona w oknie aplikacji, Wine tylko na życzenie).",
+      "details": "Claude nie ma oficjalnej aplikacji na Linuksa. Po kliknięciu „Zainstaluj” otworzy się konsola i powie to wprost; wybierzesz, czy zainstalować Claude jako aplikację WWW (claude.ai) w osobnym oknie, czy spróbować wersji dla Windowsa przez Wine (może się nie udać). Wymaga internetu i konta Claude. Aplikacja używa tego samego identyfikatora co Claude dołączony do systemu, więc nie powstaje drugi skrót.",
       "category": "apps",
       "kind": "chic-fetch",
       "source": "apps/claude",
@@ -286,8 +286,8 @@
       "new": true,
       "homepage": "https://claude.ai/download",
       "package": "packages/claude.chic",
-      "sha256": "a2a1c870191e5e3fb77f8ffee9b948e619a66bed016e91fafe02d8e7da0ae631",
-      "size": 4885,
+      "sha256": "88a78bd2ec1fa5bcd60223cf4bb6176035a26b4fbcc3d1749e24ad71201f5621",
+      "size": 4887,
       "app_id": "claude"
     },
     {
@@ -311,8 +311,8 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "description": "Muzyka i podcasty ze Spotify (instalator Windows przez Wine, a gdy się nie uda: strona w Firefoksie).",
-      "details": "Spotify nie wydaje pojedynczego pliku na Linuksa, który można pobrać bez roota, więc sklep pobiera instalator dla Windowsa i uruchamia go przez Wine (pojawi się okno instalatora Spotify; kliknij Dalej). Jeśli to się nie uda, Spotify zostanie zainstalowany jako aplikacja WWW w Firefoksie (open.spotify.com), który pobiera komponent Widevine potrzebny do muzyki chronionej DRM (w ustawieniach Firefoksa musi być włączone „Odtwarzaj treści chronione DRM”). Wymaga konta Spotify (darmowe też działa, z reklamami). Nie jest to oficjalny program na Linuksa.",
+      "description": "Muzyka i podcasty ze Spotify (brak wersji na Linuksa: strona w Firefoksie, Wine tylko na życzenie).",
+      "details": "Spotify nie wydaje pojedynczego pliku na Linuksa, który można pobrać bez roota. Po kliknięciu „Zainstaluj” otworzy się konsola i powie to wprost; wybierzesz, czy zainstalować Spotify jako aplikację WWW w Firefoksie (open.spotify.com; Firefox pobiera komponent Widevine potrzebny do muzyki chronionej DRM, w ustawieniach musi być włączone „Odtwarzaj treści chronione DRM”), czy spróbować instalatora dla Windowsa przez Wine (często się nie udaje). Wymaga konta Spotify (darmowe też działa, z reklamami). Nie jest to oficjalny program na Linuksa.",
       "category": "apps",
       "kind": "chic-fetch",
       "source": "apps/spotify",
@@ -322,8 +322,8 @@
       "new": true,
       "homepage": "https://www.spotify.com/download/linux/",
       "package": "packages/spotify.chic",
-      "sha256": "80b03a73d59ae11c0220ce2b929150f86f26837a4748e1ef719e2e671d905e8a",
-      "size": 5452,
+      "sha256": "f0de52cf883c84d45c982fe056d3c6a58a70bccbc77386d368d684f0561c8c85",
+      "size": 5453,
       "app_id": "spotify"
     },
     {
